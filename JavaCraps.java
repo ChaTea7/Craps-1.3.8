@@ -72,7 +72,7 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (missingSomthinghere) {
+            if (response.equalsIgnoreCase("yes") { //if they choose to yes, they keep playing
                 keepPlaying = true;
             } else {
                 keepPlaying = false;
