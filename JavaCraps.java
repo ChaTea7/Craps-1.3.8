@@ -27,8 +27,10 @@ public class JavaCraps {
             
             // TODO 3: If / Else If Statements
             // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
-            if (comeOutRoll == 7 || comeOutRoll == 11) {
-                System.out.println("Pass! You win the come out roll!");
+            if (comeOutRoll == 7 || comeOutRoll == 11) { //checks if the comeoutRoll is either a 7 or 11 (De Morgans)
+                System.out.println("Pass! You win the come out roll!"); //checks if the comeOutRoll is a Crp (De Morgans)
+                System.out.println("Craps! You lose.");
+            } 
             } 
             else if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
                 System.out.println("Craps! You lose.");
