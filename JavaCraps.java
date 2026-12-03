@@ -22,7 +22,9 @@ public class JavaCraps {
             // You must cast it to an (int) and shift the range to 1-6.
             
             
-            int comeOutRoll = 7;
+            int die1 = (int)(Math.random() * 6) + 1;
+            int die2 = (int)(Math.random() * 6) + 1;
+            int comeOutRoll = die1 + die2;
             System.out.println("You rolled a " + comeOutRoll);
             
             // TODO 3: If / Else If Statements
@@ -46,8 +48,7 @@ public class JavaCraps {
                 // Write a while loop condition that continues rolling as long as:
                 // currentRoll is NOT the point AND currentRoll is NOT 7.
                 // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = ??;//Treat this as an if statement
-                while (dcondition) {
+                while (!(currentRoll == point || currentRoll == 7)) {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
                     
